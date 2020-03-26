@@ -5,14 +5,15 @@
 **[Complete Python Bootcamp](https://cutt.ly/urrpm3l)** <br/>
 **[Complete Python Developer in 2020](https://cutt.ly/VtmPMjz)** <br/>
 
+持续连更，希望大家点赞支持哦 !!!
+
 [<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1585228334/tt-Github/education/part1---Copy_z9uria.jpg">](https://cutt.ly/urrpm3l)
 
 
-持续连更，希望大家点赞支持哦 !!!
-
-视频里面的代码下载:
 
 
 ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1585228333/tt-Github/education/001_ewsk9c.png)
 
 ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1585228333/tt-Github/education/002_atd8lg.png)
+
+视频里面的代码下载:
