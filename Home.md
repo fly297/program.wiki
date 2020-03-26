@@ -5,7 +5,7 @@
 **[Complete Python Bootcamp](https://cutt.ly/urrpm3l)** <br/>
 **[Complete Python Developer in 2020](https://cutt.ly/VtmPMjz)** <br/>
 
-持续连更，希望大家点赞支持哦 !!!
+**持续连更，希望大家点赞支持哦 !!!**
 
 [<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1585228334/tt-Github/education/part1---Copy_z9uria.jpg">](https://www.bilibili.com/video/BV1p7411C7Fk/)
 
